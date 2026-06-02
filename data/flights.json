@@ -1,0 +1,52 @@
+[
+  {
+    "flight_id": "F101",
+    "airline": "IndiGo",
+    "source": "Delhi",
+    "destination": "Goa",
+    "departure_time": "08:30",
+    "arrival_time": "11:00",
+    "duration_hours": 2.5,
+    "price": 4800
+  },
+  {
+    "flight_id": "F102",
+    "airline": "Air India",
+    "source": "Delhi",
+    "destination": "Goa",
+    "departure_time": "14:00",
+    "arrival_time": "16:40",
+    "duration_hours": 2.7,
+    "price": 5600
+  },
+  {
+    "flight_id": "F103",
+    "airline": "SpiceJet",
+    "source": "Delhi",
+    "destination": "Goa",
+    "departure_time": "19:15",
+    "arrival_time": "21:55",
+    "duration_hours": 2.8,
+    "price": 4300
+  },
+  {
+    "flight_id": "F104",
+    "airline": "Vistara",
+    "source": "Mumbai",
+    "destination": "Goa",
+    "departure_time": "09:00",
+    "arrival_time": "10:15",
+    "duration_hours": 1.25,
+    "price": 3200
+  },
+  {
+    "flight_id": "F105",
+    "airline": "IndiGo",
+    "source": "Delhi",
+    "destination": "Jaipur",
+    "departure_time": "07:00",
+    "arrival_time": "08:05",
+    "duration_hours": 1.1,
+    "price": 2800
+  }
+]

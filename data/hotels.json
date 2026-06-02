@@ -1,0 +1,56 @@
+[
+  {
+    "hotel_id": "H101",
+    "name": "Sea View Resort",
+    "city": "Goa",
+    "price_per_night": 3200,
+    "rating": 4.4,
+    "hotel_type": "Comfort",
+    "amenities": ["Sea View", "WiFi", "Breakfast", "Pool"]
+  },
+  {
+    "hotel_id": "H102",
+    "name": "Budget Stay Goa",
+    "city": "Goa",
+    "price_per_night": 1800,
+    "rating": 3.9,
+    "hotel_type": "Budget",
+    "amenities": ["WiFi", "Breakfast"]
+  },
+  {
+    "hotel_id": "H103",
+    "name": "Luxury Bay Palace",
+    "city": "Goa",
+    "price_per_night": 7500,
+    "rating": 4.8,
+    "hotel_type": "Luxury",
+    "amenities": ["Sea View", "Spa", "Pool", "Fine Dining"]
+  },
+  {
+    "hotel_id": "H104",
+    "name": "Blue Lagoon Comfort Inn",
+    "city": "Goa",
+    "price_per_night": 4100,
+    "rating": 4.6,
+    "hotel_type": "Comfort",
+    "amenities": ["WiFi", "Pool", "Breakfast", "Airport Pickup"]
+  },
+  {
+    "hotel_id": "H105",
+    "name": "Jaipur Heritage Stay",
+    "city": "Jaipur",
+    "price_per_night": 2800,
+    "rating": 4.3,
+    "hotel_type": "Heritage",
+    "amenities": ["WiFi", "Breakfast", "City View"]
+  },
+  {
+    "hotel_id": "H106",
+    "name": "Mumbai Central Hotel",
+    "city": "Mumbai",
+    "price_per_night": 4500,
+    "rating": 4.2,
+    "hotel_type": "Comfort",
+    "amenities": ["WiFi", "Restaurant", "Business Center"]
+  }
+]

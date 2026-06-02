@@ -1,0 +1,112 @@
+[
+  {
+    "place_id": "P101",
+    "name": "Baga Beach",
+    "city": "Goa",
+    "category": "Beach Relaxation",
+    "rating": 4.6,
+    "best_time": "Evening",
+    "estimated_cost": 500,
+    "description": "Popular beach known for nightlife, water activities, and food shacks."
+  },
+  {
+    "place_id": "P102",
+    "name": "Calangute Beach",
+    "city": "Goa",
+    "category": "Beach Relaxation",
+    "rating": 4.5,
+    "best_time": "Morning",
+    "estimated_cost": 400,
+    "description": "One of Goa's most famous beaches, suitable for relaxation and local shopping."
+  },
+  {
+    "place_id": "P103",
+    "name": "Basilica of Bom Jesus",
+    "city": "Goa",
+    "category": "Heritage & Culture",
+    "rating": 4.7,
+    "best_time": "Morning",
+    "estimated_cost": 200,
+    "description": "UNESCO World Heritage church known for Portuguese architecture and history."
+  },
+  {
+    "place_id": "P104",
+    "name": "Dudhsagar Falls",
+    "city": "Goa",
+    "category": "Nature Escape",
+    "rating": 4.8,
+    "best_time": "Morning",
+    "estimated_cost": 1200,
+    "description": "A scenic waterfall destination ideal for nature lovers and photography."
+  },
+  {
+    "place_id": "P105",
+    "name": "Anjuna Flea Market",
+    "city": "Goa",
+    "category": "Shopping",
+    "rating": 4.3,
+    "best_time": "Evening",
+    "estimated_cost": 800,
+    "description": "A vibrant market for clothes, souvenirs, jewelry, and local food."
+  },
+  {
+    "place_id": "P106",
+    "name": "Goan Food Trail",
+    "city": "Goa",
+    "category": "Food Exploration",
+    "rating": 4.4,
+    "best_time": "Night",
+    "estimated_cost": 1000,
+    "description": "Explore Goan seafood, local cafes, desserts, and traditional cuisine."
+  },
+  {
+    "place_id": "P107",
+    "name": "Fort Aguada",
+    "city": "Goa",
+    "category": "Heritage & Culture",
+    "rating": 4.5,
+    "best_time": "Evening",
+    "estimated_cost": 300,
+    "description": "Historic Portuguese fort with beautiful sea views."
+  },
+  {
+    "place_id": "P108",
+    "name": "Water Sports at Calangute",
+    "city": "Goa",
+    "category": "Adventure",
+    "rating": 4.4,
+    "best_time": "Afternoon",
+    "estimated_cost": 1800,
+    "description": "Adventure activities including parasailing, jet skiing, and banana boat rides."
+  },
+  {
+    "place_id": "P201",
+    "name": "Hawa Mahal",
+    "city": "Jaipur",
+    "category": "Heritage & Culture",
+    "rating": 4.6,
+    "best_time": "Morning",
+    "estimated_cost": 200,
+    "description": "Iconic palace known for its honeycomb-style architecture."
+  },
+  {
+    "place_id": "P202",
+    "name": "Amber Fort",
+    "city": "Jaipur",
+    "category": "Heritage & Culture",
+    "rating": 4.8,
+    "best_time": "Morning",
+    "estimated_cost": 500,
+    "description": "Famous fort with royal architecture, elephant rides, and city views."
+  },
+  {
+    "place_id": "P203",
+    "name": "Johari Bazaar",
+    "city": "Jaipur",
+    "category": "Shopping",
+    "rating": 4.4,
+    "best_time": "Evening",
+    "estimated_cost": 1000,
+    "description": "Popular market for jewelry, textiles, handicrafts, and traditional items."
+  }
+]
